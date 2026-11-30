@@ -5,9 +5,9 @@
 |                   |                         | - Format: Answering questions provided by the professor in class              |
 |                   |                         | - Midterm assessment for evaluating initial subject comprehension             |
 +-------------------+-------------------------+-------------------------------------------------------------------------------+
-| FINAL TERM EXAM   | Dec 14 @ 12: AM         | - Location: Grasso Classroom (room number TBC)                                |
-|                   |                         | - Status: No further information is available yet                             |
-|                   |                         |                                                                               |
+| FINAL TERM EXAM   | Dec 14 @ 12: AM         | - Location: Grasso Classroom (room Grasso)                                    |
+|                   |                         | - Format: Answering questions provided by the professor in class about        |
+|                   |                         |   Cybersecurity                                                               |
 +-------------------+-------------------------+-------------------------------------------------------------------------------+
 | FIRST ORAL        | Jan 18, 2027 @ 10:00 AM | - Location: Grasso Classroom (room Grasso)                                    |
 |                   |                         | - Official first oral exam session                                            |
